@@ -1,0 +1,601 @@
+text,category,priority
+i have a problem with login because it is completely blocked,Login,High
+i have a problem with login because it has stopped working,Login,High
+i have a problem with login because it is causing a critical error,Login,High
+i have a problem with login because it is preventing access,Login,High
+i have a problem with login because it is affecting important work,Login,High
+i have a problem with password because it is completely blocked,Login,High
+i have a problem with password because it has stopped working,Login,High
+i have a problem with password because it is causing a critical error,Login,High
+i have a problem with password because it is preventing access,Login,High
+i have a problem with password because it is affecting important work,Login,High
+i have a problem with username because it is completely blocked,Login,High
+i have a problem with username because it has stopped working,Login,High
+i have a problem with username because it is causing a critical error,Login,High
+i have a problem with username because it is preventing access,Login,High
+i have a problem with username because it is affecting important work,Login,High
+i have a problem with account access because it is completely blocked,Login,High
+i have a problem with account access because it has stopped working,Login,High
+i have a problem with account access because it is causing a critical error,Login,High
+i have a problem with account access because it is preventing access,Login,High
+i have a problem with account access because it is affecting important work,Login,High
+i have a problem with sign in because it is completely blocked,Login,High
+i have a problem with sign in because it has stopped working,Login,High
+i have a problem with sign in because it is causing a critical error,Login,High
+i have a problem with sign in because it is preventing access,Login,High
+i have a problem with sign in because it is affecting important work,Login,High
+i have a problem with forgot password because it is completely blocked,Login,High
+i have a problem with forgot password because it has stopped working,Login,High
+i have a problem with forgot password because it is causing a critical error,Login,High
+i have a problem with forgot password because it is preventing access,Login,High
+i have a problem with forgot password because it is affecting important work,Login,High
+i have a problem with verification because it is completely blocked,Login,High
+i have a problem with verification because it has stopped working,Login,High
+i have a problem with verification because it is causing a critical error,Login,High
+i have a problem with verification because it is preventing access,Login,High
+i have a problem with verification because it is affecting important work,Login,High
+i have a problem with user id because it is completely blocked,Login,High
+i have a problem with user id because it has stopped working,Login,High
+i have a problem with user id because it is causing a critical error,Login,High
+i have a problem with user id because it is preventing access,Login,High
+i have a problem with user id because it is affecting important work,Login,High
+i have a problem with authentication because it is completely blocked,Login,High
+i have a problem with authentication because it has stopped working,Login,High
+i have a problem with authentication because it is causing a critical error,Login,High
+i have a problem with authentication because it is preventing access,Login,High
+i have a problem with authentication because it is affecting important work,Login,High
+i have a problem with login page because it is completely blocked,Login,High
+i have a problem with login page because it has stopped working,Login,High
+i have a problem with login page because it is causing a critical error,Login,High
+i have a problem with login page because it is preventing access,Login,High
+i have a problem with login page because it is affecting important work,Login,High
+i have a problem with login because it is working intermittently,Login,Medium
+i have a problem with login because it is responding slowly,Login,Medium
+i have a problem with login because it is showing occasional errors,Login,Medium
+i have a problem with login because it is causing delays,Login,Medium
+i have a problem with login because it is not working properly,Login,Medium
+i have a problem with password because it is working intermittently,Login,Medium
+i have a problem with password because it is responding slowly,Login,Medium
+i have a problem with password because it is showing occasional errors,Login,Medium
+i have a problem with password because it is causing delays,Login,Medium
+i have a problem with password because it is not working properly,Login,Medium
+i have a problem with username because it is working intermittently,Login,Medium
+i have a problem with username because it is responding slowly,Login,Medium
+i have a problem with username because it is showing occasional errors,Login,Medium
+i have a problem with username because it is causing delays,Login,Medium
+i have a problem with username because it is not working properly,Login,Medium
+i have a problem with account access because it is working intermittently,Login,Medium
+i have a problem with account access because it is responding slowly,Login,Medium
+i have a problem with account access because it is showing occasional errors,Login,Medium
+i have a problem with account access because it is causing delays,Login,Medium
+i have a problem with account access because it is not working properly,Login,Medium
+i have a problem with sign in because it is working intermittently,Login,Medium
+i have a problem with sign in because it is responding slowly,Login,Medium
+i have a problem with sign in because it is showing occasional errors,Login,Medium
+i have a problem with sign in because it is causing delays,Login,Medium
+i have a problem with sign in because it is not working properly,Login,Medium
+i have a problem with forgot password because it is working intermittently,Login,Medium
+i have a problem with forgot password because it is responding slowly,Login,Medium
+i have a problem with forgot password because it is showing occasional errors,Login,Medium
+i have a problem with forgot password because it is causing delays,Login,Medium
+i have a problem with forgot password because it is not working properly,Login,Medium
+i have a problem with verification because it is working intermittently,Login,Medium
+i have a problem with verification because it is responding slowly,Login,Medium
+i have a problem with verification because it is showing occasional errors,Login,Medium
+i have a problem with verification because it is causing delays,Login,Medium
+i have a problem with verification because it is not working properly,Login,Medium
+i have a problem with user id because it is working intermittently,Login,Medium
+i have a problem with user id because it is responding slowly,Login,Medium
+i have a problem with user id because it is showing occasional errors,Login,Medium
+i have a problem with user id because it is causing delays,Login,Medium
+i have a problem with user id because it is not working properly,Login,Medium
+i have a problem with authentication because it is working intermittently,Login,Medium
+i have a problem with authentication because it is responding slowly,Login,Medium
+i have a problem with authentication because it is showing occasional errors,Login,Medium
+i have a problem with authentication because it is causing delays,Login,Medium
+i have a problem with authentication because it is not working properly,Login,Medium
+i have a problem with login page because it is working intermittently,Login,Medium
+i have a problem with login page because it is responding slowly,Login,Medium
+i have a problem with login page because it is showing occasional errors,Login,Medium
+i have a problem with login page because it is causing delays,Login,Medium
+i have a problem with login page because it is not working properly,Login,Medium
+i have a problem with login because it needs some information,Login,Low
+i have a problem with login because it needs a minor update,Login,Low
+i have a problem with login because it requires clarification,Login,Low
+i have a problem with login because it needs a small adjustment,Login,Low
+i have a problem with login because it requires general assistance,Login,Low
+i have a problem with password because it needs some information,Login,Low
+i have a problem with password because it needs a minor update,Login,Low
+i have a problem with password because it requires clarification,Login,Low
+i have a problem with password because it needs a small adjustment,Login,Low
+i have a problem with password because it requires general assistance,Login,Low
+i have a problem with username because it needs some information,Login,Low
+i have a problem with username because it needs a minor update,Login,Low
+i have a problem with username because it requires clarification,Login,Low
+i have a problem with username because it needs a small adjustment,Login,Low
+i have a problem with username because it requires general assistance,Login,Low
+i have a problem with account access because it needs some information,Login,Low
+i have a problem with account access because it needs a minor update,Login,Low
+i have a problem with account access because it requires clarification,Login,Low
+i have a problem with account access because it needs a small adjustment,Login,Low
+i have a problem with account access because it requires general assistance,Login,Low
+i have a problem with sign in because it needs some information,Login,Low
+i have a problem with sign in because it needs a minor update,Login,Low
+i have a problem with sign in because it requires clarification,Login,Low
+i have a problem with sign in because it needs a small adjustment,Login,Low
+i have a problem with sign in because it requires general assistance,Login,Low
+i have a problem with forgot password because it needs some information,Login,Low
+i have a problem with forgot password because it needs a minor update,Login,Low
+i have a problem with forgot password because it requires clarification,Login,Low
+i have a problem with forgot password because it needs a small adjustment,Login,Low
+i have a problem with forgot password because it requires general assistance,Login,Low
+i have a problem with verification because it needs some information,Login,Low
+i have a problem with verification because it needs a minor update,Login,Low
+i have a problem with verification because it requires clarification,Login,Low
+i have a problem with verification because it needs a small adjustment,Login,Low
+i have a problem with verification because it requires general assistance,Login,Low
+i have a problem with user id because it needs some information,Login,Low
+i have a problem with user id because it needs a minor update,Login,Low
+i have a problem with user id because it requires clarification,Login,Low
+i have a problem with user id because it needs a small adjustment,Login,Low
+i have a problem with user id because it requires general assistance,Login,Low
+i have a problem with authentication because it needs some information,Login,Low
+i have a problem with authentication because it needs a minor update,Login,Low
+i have a problem with authentication because it requires clarification,Login,Low
+i have a problem with authentication because it needs a small adjustment,Login,Low
+i have a problem with authentication because it requires general assistance,Login,Low
+i have a problem with login page because it needs some information,Login,Low
+i have a problem with login page because it needs a minor update,Login,Low
+i have a problem with login page because it requires clarification,Login,Low
+i have a problem with login page because it needs a small adjustment,Login,Low
+i have a problem with login page because it requires general assistance,Login,Low
+i have a problem with software because it is completely blocked,Technical,High
+i have a problem with software because it has stopped working,Technical,High
+i have a problem with software because it is causing a critical error,Technical,High
+i have a problem with software because it is preventing access,Technical,High
+i have a problem with software because it is affecting important work,Technical,High
+i have a problem with application because it is completely blocked,Technical,High
+i have a problem with application because it has stopped working,Technical,High
+i have a problem with application because it is causing a critical error,Technical,High
+i have a problem with application because it is preventing access,Technical,High
+i have a problem with application because it is affecting important work,Technical,High
+i have a problem with system because it is completely blocked,Technical,High
+i have a problem with system because it has stopped working,Technical,High
+i have a problem with system because it is causing a critical error,Technical,High
+i have a problem with system because it is preventing access,Technical,High
+i have a problem with system because it is affecting important work,Technical,High
+i have a problem with website because it is completely blocked,Technical,High
+i have a problem with website because it has stopped working,Technical,High
+i have a problem with website because it is causing a critical error,Technical,High
+i have a problem with website because it is preventing access,Technical,High
+i have a problem with website because it is affecting important work,Technical,High
+i have a problem with server because it is completely blocked,Technical,High
+i have a problem with server because it has stopped working,Technical,High
+i have a problem with server because it is causing a critical error,Technical,High
+i have a problem with server because it is preventing access,Technical,High
+i have a problem with server because it is affecting important work,Technical,High
+i have a problem with network because it is completely blocked,Technical,High
+i have a problem with network because it has stopped working,Technical,High
+i have a problem with network because it is causing a critical error,Technical,High
+i have a problem with network because it is preventing access,Technical,High
+i have a problem with network because it is affecting important work,Technical,High
+i have a problem with browser because it is completely blocked,Technical,High
+i have a problem with browser because it has stopped working,Technical,High
+i have a problem with browser because it is causing a critical error,Technical,High
+i have a problem with browser because it is preventing access,Technical,High
+i have a problem with browser because it is affecting important work,Technical,High
+i have a problem with computer because it is completely blocked,Technical,High
+i have a problem with computer because it has stopped working,Technical,High
+i have a problem with computer because it is causing a critical error,Technical,High
+i have a problem with computer because it is preventing access,Technical,High
+i have a problem with computer because it is affecting important work,Technical,High
+i have a problem with installation because it is completely blocked,Technical,High
+i have a problem with installation because it has stopped working,Technical,High
+i have a problem with installation because it is causing a critical error,Technical,High
+i have a problem with installation because it is preventing access,Technical,High
+i have a problem with installation because it is affecting important work,Technical,High
+i have a problem with database because it is completely blocked,Technical,High
+i have a problem with database because it has stopped working,Technical,High
+i have a problem with database because it is causing a critical error,Technical,High
+i have a problem with database because it is preventing access,Technical,High
+i have a problem with database because it is affecting important work,Technical,High
+i have a problem with software because it is working intermittently,Technical,Medium
+i have a problem with software because it is responding slowly,Technical,Medium
+i have a problem with software because it is showing occasional errors,Technical,Medium
+i have a problem with software because it is causing delays,Technical,Medium
+i have a problem with software because it is not working properly,Technical,Medium
+i have a problem with application because it is working intermittently,Technical,Medium
+i have a problem with application because it is responding slowly,Technical,Medium
+i have a problem with application because it is showing occasional errors,Technical,Medium
+i have a problem with application because it is causing delays,Technical,Medium
+i have a problem with application because it is not working properly,Technical,Medium
+i have a problem with system because it is working intermittently,Technical,Medium
+i have a problem with system because it is responding slowly,Technical,Medium
+i have a problem with system because it is showing occasional errors,Technical,Medium
+i have a problem with system because it is causing delays,Technical,Medium
+i have a problem with system because it is not working properly,Technical,Medium
+i have a problem with website because it is working intermittently,Technical,Medium
+i have a problem with website because it is responding slowly,Technical,Medium
+i have a problem with website because it is showing occasional errors,Technical,Medium
+i have a problem with website because it is causing delays,Technical,Medium
+i have a problem with website because it is not working properly,Technical,Medium
+i have a problem with server because it is working intermittently,Technical,Medium
+i have a problem with server because it is responding slowly,Technical,Medium
+i have a problem with server because it is showing occasional errors,Technical,Medium
+i have a problem with server because it is causing delays,Technical,Medium
+i have a problem with server because it is not working properly,Technical,Medium
+i have a problem with network because it is working intermittently,Technical,Medium
+i have a problem with network because it is responding slowly,Technical,Medium
+i have a problem with network because it is showing occasional errors,Technical,Medium
+i have a problem with network because it is causing delays,Technical,Medium
+i have a problem with network because it is not working properly,Technical,Medium
+i have a problem with browser because it is working intermittently,Technical,Medium
+i have a problem with browser because it is responding slowly,Technical,Medium
+i have a problem with browser because it is showing occasional errors,Technical,Medium
+i have a problem with browser because it is causing delays,Technical,Medium
+i have a problem with browser because it is not working properly,Technical,Medium
+i have a problem with computer because it is working intermittently,Technical,Medium
+i have a problem with computer because it is responding slowly,Technical,Medium
+i have a problem with computer because it is showing occasional errors,Technical,Medium
+i have a problem with computer because it is causing delays,Technical,Medium
+i have a problem with computer because it is not working properly,Technical,Medium
+i have a problem with installation because it is working intermittently,Technical,Medium
+i have a problem with installation because it is responding slowly,Technical,Medium
+i have a problem with installation because it is showing occasional errors,Technical,Medium
+i have a problem with installation because it is causing delays,Technical,Medium
+i have a problem with installation because it is not working properly,Technical,Medium
+i have a problem with database because it is working intermittently,Technical,Medium
+i have a problem with database because it is responding slowly,Technical,Medium
+i have a problem with database because it is showing occasional errors,Technical,Medium
+i have a problem with database because it is causing delays,Technical,Medium
+i have a problem with database because it is not working properly,Technical,Medium
+i have a problem with software because it needs some information,Technical,Low
+i have a problem with software because it needs a minor update,Technical,Low
+i have a problem with software because it requires clarification,Technical,Low
+i have a problem with software because it needs a small adjustment,Technical,Low
+i have a problem with software because it requires general assistance,Technical,Low
+i have a problem with application because it needs some information,Technical,Low
+i have a problem with application because it needs a minor update,Technical,Low
+i have a problem with application because it requires clarification,Technical,Low
+i have a problem with application because it needs a small adjustment,Technical,Low
+i have a problem with application because it requires general assistance,Technical,Low
+i have a problem with system because it needs some information,Technical,Low
+i have a problem with system because it needs a minor update,Technical,Low
+i have a problem with system because it requires clarification,Technical,Low
+i have a problem with system because it needs a small adjustment,Technical,Low
+i have a problem with system because it requires general assistance,Technical,Low
+i have a problem with website because it needs some information,Technical,Low
+i have a problem with website because it needs a minor update,Technical,Low
+i have a problem with website because it requires clarification,Technical,Low
+i have a problem with website because it needs a small adjustment,Technical,Low
+i have a problem with website because it requires general assistance,Technical,Low
+i have a problem with server because it needs some information,Technical,Low
+i have a problem with server because it needs a minor update,Technical,Low
+i have a problem with server because it requires clarification,Technical,Low
+i have a problem with server because it needs a small adjustment,Technical,Low
+i have a problem with server because it requires general assistance,Technical,Low
+i have a problem with network because it needs some information,Technical,Low
+i have a problem with network because it needs a minor update,Technical,Low
+i have a problem with network because it requires clarification,Technical,Low
+i have a problem with network because it needs a small adjustment,Technical,Low
+i have a problem with network because it requires general assistance,Technical,Low
+i have a problem with browser because it needs some information,Technical,Low
+i have a problem with browser because it needs a minor update,Technical,Low
+i have a problem with browser because it requires clarification,Technical,Low
+i have a problem with browser because it needs a small adjustment,Technical,Low
+i have a problem with browser because it requires general assistance,Technical,Low
+i have a problem with computer because it needs some information,Technical,Low
+i have a problem with computer because it needs a minor update,Technical,Low
+i have a problem with computer because it requires clarification,Technical,Low
+i have a problem with computer because it needs a small adjustment,Technical,Low
+i have a problem with computer because it requires general assistance,Technical,Low
+i have a problem with installation because it needs some information,Technical,Low
+i have a problem with installation because it needs a minor update,Technical,Low
+i have a problem with installation because it requires clarification,Technical,Low
+i have a problem with installation because it needs a small adjustment,Technical,Low
+i have a problem with installation because it requires general assistance,Technical,Low
+i have a problem with database because it needs some information,Technical,Low
+i have a problem with database because it needs a minor update,Technical,Low
+i have a problem with database because it requires clarification,Technical,Low
+i have a problem with database because it needs a small adjustment,Technical,Low
+i have a problem with database because it requires general assistance,Technical,Low
+i have a problem with payment because it is completely blocked,Payment,High
+i have a problem with payment because it has stopped working,Payment,High
+i have a problem with payment because it is causing a critical error,Payment,High
+i have a problem with payment because it is preventing access,Payment,High
+i have a problem with payment because it is affecting important work,Payment,High
+i have a problem with refund because it is completely blocked,Payment,High
+i have a problem with refund because it has stopped working,Payment,High
+i have a problem with refund because it is causing a critical error,Payment,High
+i have a problem with refund because it is preventing access,Payment,High
+i have a problem with refund because it is affecting important work,Payment,High
+i have a problem with transaction because it is completely blocked,Payment,High
+i have a problem with transaction because it has stopped working,Payment,High
+i have a problem with transaction because it is causing a critical error,Payment,High
+i have a problem with transaction because it is preventing access,Payment,High
+i have a problem with transaction because it is affecting important work,Payment,High
+i have a problem with credit card because it is completely blocked,Payment,High
+i have a problem with credit card because it has stopped working,Payment,High
+i have a problem with credit card because it is causing a critical error,Payment,High
+i have a problem with credit card because it is preventing access,Payment,High
+i have a problem with credit card because it is affecting important work,Payment,High
+i have a problem with debit card because it is completely blocked,Payment,High
+i have a problem with debit card because it has stopped working,Payment,High
+i have a problem with debit card because it is causing a critical error,Payment,High
+i have a problem with debit card because it is preventing access,Payment,High
+i have a problem with debit card because it is affecting important work,Payment,High
+i have a problem with invoice because it is completely blocked,Payment,High
+i have a problem with invoice because it has stopped working,Payment,High
+i have a problem with invoice because it is causing a critical error,Payment,High
+i have a problem with invoice because it is preventing access,Payment,High
+i have a problem with invoice because it is affecting important work,Payment,High
+i have a problem with billing because it is completely blocked,Payment,High
+i have a problem with billing because it has stopped working,Payment,High
+i have a problem with billing because it is causing a critical error,Payment,High
+i have a problem with billing because it is preventing access,Payment,High
+i have a problem with billing because it is affecting important work,Payment,High
+i have a problem with bank transfer because it is completely blocked,Payment,High
+i have a problem with bank transfer because it has stopped working,Payment,High
+i have a problem with bank transfer because it is causing a critical error,Payment,High
+i have a problem with bank transfer because it is preventing access,Payment,High
+i have a problem with bank transfer because it is affecting important work,Payment,High
+i have a problem with subscription because it is completely blocked,Payment,High
+i have a problem with subscription because it has stopped working,Payment,High
+i have a problem with subscription because it is causing a critical error,Payment,High
+i have a problem with subscription because it is preventing access,Payment,High
+i have a problem with subscription because it is affecting important work,Payment,High
+i have a problem with checkout because it is completely blocked,Payment,High
+i have a problem with checkout because it has stopped working,Payment,High
+i have a problem with checkout because it is causing a critical error,Payment,High
+i have a problem with checkout because it is preventing access,Payment,High
+i have a problem with checkout because it is affecting important work,Payment,High
+i have a problem with payment because it is working intermittently,Payment,Medium
+i have a problem with payment because it is responding slowly,Payment,Medium
+i have a problem with payment because it is showing occasional errors,Payment,Medium
+i have a problem with payment because it is causing delays,Payment,Medium
+i have a problem with payment because it is not working properly,Payment,Medium
+i have a problem with refund because it is working intermittently,Payment,Medium
+i have a problem with refund because it is responding slowly,Payment,Medium
+i have a problem with refund because it is showing occasional errors,Payment,Medium
+i have a problem with refund because it is causing delays,Payment,Medium
+i have a problem with refund because it is not working properly,Payment,Medium
+i have a problem with transaction because it is working intermittently,Payment,Medium
+i have a problem with transaction because it is responding slowly,Payment,Medium
+i have a problem with transaction because it is showing occasional errors,Payment,Medium
+i have a problem with transaction because it is causing delays,Payment,Medium
+i have a problem with transaction because it is not working properly,Payment,Medium
+i have a problem with credit card because it is working intermittently,Payment,Medium
+i have a problem with credit card because it is responding slowly,Payment,Medium
+i have a problem with credit card because it is showing occasional errors,Payment,Medium
+i have a problem with credit card because it is causing delays,Payment,Medium
+i have a problem with credit card because it is not working properly,Payment,Medium
+i have a problem with debit card because it is working intermittently,Payment,Medium
+i have a problem with debit card because it is responding slowly,Payment,Medium
+i have a problem with debit card because it is showing occasional errors,Payment,Medium
+i have a problem with debit card because it is causing delays,Payment,Medium
+i have a problem with debit card because it is not working properly,Payment,Medium
+i have a problem with invoice because it is working intermittently,Payment,Medium
+i have a problem with invoice because it is responding slowly,Payment,Medium
+i have a problem with invoice because it is showing occasional errors,Payment,Medium
+i have a problem with invoice because it is causing delays,Payment,Medium
+i have a problem with invoice because it is not working properly,Payment,Medium
+i have a problem with billing because it is working intermittently,Payment,Medium
+i have a problem with billing because it is responding slowly,Payment,Medium
+i have a problem with billing because it is showing occasional errors,Payment,Medium
+i have a problem with billing because it is causing delays,Payment,Medium
+i have a problem with billing because it is not working properly,Payment,Medium
+i have a problem with bank transfer because it is working intermittently,Payment,Medium
+i have a problem with bank transfer because it is responding slowly,Payment,Medium
+i have a problem with bank transfer because it is showing occasional errors,Payment,Medium
+i have a problem with bank transfer because it is causing delays,Payment,Medium
+i have a problem with bank transfer because it is not working properly,Payment,Medium
+i have a problem with subscription because it is working intermittently,Payment,Medium
+i have a problem with subscription because it is responding slowly,Payment,Medium
+i have a problem with subscription because it is showing occasional errors,Payment,Medium
+i have a problem with subscription because it is causing delays,Payment,Medium
+i have a problem with subscription because it is not working properly,Payment,Medium
+i have a problem with checkout because it is working intermittently,Payment,Medium
+i have a problem with checkout because it is responding slowly,Payment,Medium
+i have a problem with checkout because it is showing occasional errors,Payment,Medium
+i have a problem with checkout because it is causing delays,Payment,Medium
+i have a problem with checkout because it is not working properly,Payment,Medium
+i have a problem with payment because it needs some information,Payment,Low
+i have a problem with payment because it needs a minor update,Payment,Low
+i have a problem with payment because it requires clarification,Payment,Low
+i have a problem with payment because it needs a small adjustment,Payment,Low
+i have a problem with payment because it requires general assistance,Payment,Low
+i have a problem with refund because it needs some information,Payment,Low
+i have a problem with refund because it needs a minor update,Payment,Low
+i have a problem with refund because it requires clarification,Payment,Low
+i have a problem with refund because it needs a small adjustment,Payment,Low
+i have a problem with refund because it requires general assistance,Payment,Low
+i have a problem with transaction because it needs some information,Payment,Low
+i have a problem with transaction because it needs a minor update,Payment,Low
+i have a problem with transaction because it requires clarification,Payment,Low
+i have a problem with transaction because it needs a small adjustment,Payment,Low
+i have a problem with transaction because it requires general assistance,Payment,Low
+i have a problem with credit card because it needs some information,Payment,Low
+i have a problem with credit card because it needs a minor update,Payment,Low
+i have a problem with credit card because it requires clarification,Payment,Low
+i have a problem with credit card because it needs a small adjustment,Payment,Low
+i have a problem with credit card because it requires general assistance,Payment,Low
+i have a problem with debit card because it needs some information,Payment,Low
+i have a problem with debit card because it needs a minor update,Payment,Low
+i have a problem with debit card because it requires clarification,Payment,Low
+i have a problem with debit card because it needs a small adjustment,Payment,Low
+i have a problem with debit card because it requires general assistance,Payment,Low
+i have a problem with invoice because it needs some information,Payment,Low
+i have a problem with invoice because it needs a minor update,Payment,Low
+i have a problem with invoice because it requires clarification,Payment,Low
+i have a problem with invoice because it needs a small adjustment,Payment,Low
+i have a problem with invoice because it requires general assistance,Payment,Low
+i have a problem with billing because it needs some information,Payment,Low
+i have a problem with billing because it needs a minor update,Payment,Low
+i have a problem with billing because it requires clarification,Payment,Low
+i have a problem with billing because it needs a small adjustment,Payment,Low
+i have a problem with billing because it requires general assistance,Payment,Low
+i have a problem with bank transfer because it needs some information,Payment,Low
+i have a problem with bank transfer because it needs a minor update,Payment,Low
+i have a problem with bank transfer because it requires clarification,Payment,Low
+i have a problem with bank transfer because it needs a small adjustment,Payment,Low
+i have a problem with bank transfer because it requires general assistance,Payment,Low
+i have a problem with subscription because it needs some information,Payment,Low
+i have a problem with subscription because it needs a minor update,Payment,Low
+i have a problem with subscription because it requires clarification,Payment,Low
+i have a problem with subscription because it needs a small adjustment,Payment,Low
+i have a problem with subscription because it requires general assistance,Payment,Low
+i have a problem with checkout because it needs some information,Payment,Low
+i have a problem with checkout because it needs a minor update,Payment,Low
+i have a problem with checkout because it requires clarification,Payment,Low
+i have a problem with checkout because it needs a small adjustment,Payment,Low
+i have a problem with checkout because it requires general assistance,Payment,Low
+i have a problem with account details because it is completely blocked,Account,High
+i have a problem with account details because it has stopped working,Account,High
+i have a problem with account details because it is causing a critical error,Account,High
+i have a problem with account details because it is preventing access,Account,High
+i have a problem with account details because it is affecting important work,Account,High
+i have a problem with profile because it is completely blocked,Account,High
+i have a problem with profile because it has stopped working,Account,High
+i have a problem with profile because it is causing a critical error,Account,High
+i have a problem with profile because it is preventing access,Account,High
+i have a problem with profile because it is affecting important work,Account,High
+i have a problem with email address because it is completely blocked,Account,High
+i have a problem with email address because it has stopped working,Account,High
+i have a problem with email address because it is causing a critical error,Account,High
+i have a problem with email address because it is preventing access,Account,High
+i have a problem with email address because it is affecting important work,Account,High
+i have a problem with phone number because it is completely blocked,Account,High
+i have a problem with phone number because it has stopped working,Account,High
+i have a problem with phone number because it is causing a critical error,Account,High
+i have a problem with phone number because it is preventing access,Account,High
+i have a problem with phone number because it is affecting important work,Account,High
+i have a problem with personal information because it is completely blocked,Account,High
+i have a problem with personal information because it has stopped working,Account,High
+i have a problem with personal information because it is causing a critical error,Account,High
+i have a problem with personal information because it is preventing access,Account,High
+i have a problem with personal information because it is affecting important work,Account,High
+i have a problem with account settings because it is completely blocked,Account,High
+i have a problem with account settings because it has stopped working,Account,High
+i have a problem with account settings because it is causing a critical error,Account,High
+i have a problem with account settings because it is preventing access,Account,High
+i have a problem with account settings because it is affecting important work,Account,High
+i have a problem with user profile because it is completely blocked,Account,High
+i have a problem with user profile because it has stopped working,Account,High
+i have a problem with user profile because it is causing a critical error,Account,High
+i have a problem with user profile because it is preventing access,Account,High
+i have a problem with user profile because it is affecting important work,Account,High
+i have a problem with account update because it is completely blocked,Account,High
+i have a problem with account update because it has stopped working,Account,High
+i have a problem with account update because it is causing a critical error,Account,High
+i have a problem with account update because it is preventing access,Account,High
+i have a problem with account update because it is affecting important work,Account,High
+i have a problem with contact details because it is completely blocked,Account,High
+i have a problem with contact details because it has stopped working,Account,High
+i have a problem with contact details because it is causing a critical error,Account,High
+i have a problem with contact details because it is preventing access,Account,High
+i have a problem with contact details because it is affecting important work,Account,High
+i have a problem with registration because it is completely blocked,Account,High
+i have a problem with registration because it has stopped working,Account,High
+i have a problem with registration because it is causing a critical error,Account,High
+i have a problem with registration because it is preventing access,Account,High
+i have a problem with registration because it is affecting important work,Account,High
+i have a problem with account details because it is working intermittently,Account,Medium
+i have a problem with account details because it is responding slowly,Account,Medium
+i have a problem with account details because it is showing occasional errors,Account,Medium
+i have a problem with account details because it is causing delays,Account,Medium
+i have a problem with account details because it is not working properly,Account,Medium
+i have a problem with profile because it is working intermittently,Account,Medium
+i have a problem with profile because it is responding slowly,Account,Medium
+i have a problem with profile because it is showing occasional errors,Account,Medium
+i have a problem with profile because it is causing delays,Account,Medium
+i have a problem with profile because it is not working properly,Account,Medium
+i have a problem with email address because it is working intermittently,Account,Medium
+i have a problem with email address because it is responding slowly,Account,Medium
+i have a problem with email address because it is showing occasional errors,Account,Medium
+i have a problem with email address because it is causing delays,Account,Medium
+i have a problem with email address because it is not working properly,Account,Medium
+i have a problem with phone number because it is working intermittently,Account,Medium
+i have a problem with phone number because it is responding slowly,Account,Medium
+i have a problem with phone number because it is showing occasional errors,Account,Medium
+i have a problem with phone number because it is causing delays,Account,Medium
+i have a problem with phone number because it is not working properly,Account,Medium
+i have a problem with personal information because it is working intermittently,Account,Medium
+i have a problem with personal information because it is responding slowly,Account,Medium
+i have a problem with personal information because it is showing occasional errors,Account,Medium
+i have a problem with personal information because it is causing delays,Account,Medium
+i have a problem with personal information because it is not working properly,Account,Medium
+i have a problem with account settings because it is working intermittently,Account,Medium
+i have a problem with account settings because it is responding slowly,Account,Medium
+i have a problem with account settings because it is showing occasional errors,Account,Medium
+i have a problem with account settings because it is causing delays,Account,Medium
+i have a problem with account settings because it is not working properly,Account,Medium
+i have a problem with user profile because it is working intermittently,Account,Medium
+i have a problem with user profile because it is responding slowly,Account,Medium
+i have a problem with user profile because it is showing occasional errors,Account,Medium
+i have a problem with user profile because it is causing delays,Account,Medium
+i have a problem with user profile because it is not working properly,Account,Medium
+i have a problem with account update because it is working intermittently,Account,Medium
+i have a problem with account update because it is responding slowly,Account,Medium
+i have a problem with account update because it is showing occasional errors,Account,Medium
+i have a problem with account update because it is causing delays,Account,Medium
+i have a problem with account update because it is not working properly,Account,Medium
+i have a problem with contact details because it is working intermittently,Account,Medium
+i have a problem with contact details because it is responding slowly,Account,Medium
+i have a problem with contact details because it is showing occasional errors,Account,Medium
+i have a problem with contact details because it is causing delays,Account,Medium
+i have a problem with contact details because it is not working properly,Account,Medium
+i have a problem with registration because it is working intermittently,Account,Medium
+i have a problem with registration because it is responding slowly,Account,Medium
+i have a problem with registration because it is showing occasional errors,Account,Medium
+i have a problem with registration because it is causing delays,Account,Medium
+i have a problem with registration because it is not working properly,Account,Medium
+i have a problem with account details because it needs some information,Account,Low
+i have a problem with account details because it needs a minor update,Account,Low
+i have a problem with account details because it requires clarification,Account,Low
+i have a problem with account details because it needs a small adjustment,Account,Low
+i have a problem with account details because it requires general assistance,Account,Low
+i have a problem with profile because it needs some information,Account,Low
+i have a problem with profile because it needs a minor update,Account,Low
+i have a problem with profile because it requires clarification,Account,Low
+i have a problem with profile because it needs a small adjustment,Account,Low
+i have a problem with profile because it requires general assistance,Account,Low
+i have a problem with email address because it needs some information,Account,Low
+i have a problem with email address because it needs a minor update,Account,Low
+i have a problem with email address because it requires clarification,Account,Low
+i have a problem with email address because it needs a small adjustment,Account,Low
+i have a problem with email address because it requires general assistance,Account,Low
+i have a problem with phone number because it needs some information,Account,Low
+i have a problem with phone number because it needs a minor update,Account,Low
+i have a problem with phone number because it requires clarification,Account,Low
+i have a problem with phone number because it needs a small adjustment,Account,Low
+i have a problem with phone number because it requires general assistance,Account,Low
+i have a problem with personal information because it needs some information,Account,Low
+i have a problem with personal information because it needs a minor update,Account,Low
+i have a problem with personal information because it requires clarification,Account,Low
+i have a problem with personal information because it needs a small adjustment,Account,Low
+i have a problem with personal information because it requires general assistance,Account,Low
+i have a problem with account settings because it needs some information,Account,Low
+i have a problem with account settings because it needs a minor update,Account,Low
+i have a problem with account settings because it requires clarification,Account,Low
+i have a problem with account settings because it needs a small adjustment,Account,Low
+i have a problem with account settings because it requires general assistance,Account,Low
+i have a problem with user profile because it needs some information,Account,Low
+i have a problem with user profile because it needs a minor update,Account,Low
+i have a problem with user profile because it requires clarification,Account,Low
+i have a problem with user profile because it needs a small adjustment,Account,Low
+i have a problem with user profile because it requires general assistance,Account,Low
+i have a problem with account update because it needs some information,Account,Low
+i have a problem with account update because it needs a minor update,Account,Low
+i have a problem with account update because it requires clarification,Account,Low
+i have a problem with account update because it needs a small adjustment,Account,Low
+i have a problem with account update because it requires general assistance,Account,Low
+i have a problem with contact details because it needs some information,Account,Low
+i have a problem with contact details because it needs a minor update,Account,Low
+i have a problem with contact details because it requires clarification,Account,Low
+i have a problem with contact details because it needs a small adjustment,Account,Low
+i have a problem with contact details because it requires general assistance,Account,Low
+i have a problem with registration because it needs some information,Account,Low
+i have a problem with registration because it needs a minor update,Account,Low
+i have a problem with registration because it requires clarification,Account,Low
+i have a problem with registration because it needs a small adjustment,Account,Low
+i have a problem with registration because it requires general assistance,Account,Low

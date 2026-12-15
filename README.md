@@ -53,3 +53,14 @@ The response contains:
 python -m pytest test_app.py -v
 
 All 4 tests should pass.
+## Model Download
+
+Download the DistilBERT model from Google Drive:
+
+[Download DistilBERT Model](https://drive.google.com/drive/folders/1DwvVafnohODbsxL9A6A9QloKTEZpZEpf?usp=drive_link)
+
+Extract the downloaded model folder into the project directory.
+
+The folder name should be:
+
+distilbert_model
